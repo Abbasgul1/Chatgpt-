@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical web design studio helping independent businesses build a clearer, more useful online presence.">
+  <meta name="theme-color" content="#101827">
+  <title>Web Design Studio — Clear, fast websites for growing businesses</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#111c2f;--text:#f4f7fb;--muted:#aab7ca;--line:#26364d;--accent:#9ce3ce;--accent2:#d5f5e9}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#1b3850 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:-.03em}.nav a{text-decoration:none;color:var(--muted);font-size:14px;margin-left:24px}.nav a:hover{color:var(--text)}
+    .hero{padding:104px 0 84px;max-width:820px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero p{font-size:19px;color:var(--muted);max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--line)}.primary{background:var(--accent);color:#10231f;border-color:var(--accent)}.secondary{color:var(--text)}.section{padding:64px 0;border-top:1px solid var(--line)}.section h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.04em;margin:8px 0 28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#142238,#101a2b);border:1px solid var(--line);border-radius:18px;padding:24px}.card h3{margin:8px 0}.card p,.muted{color:var(--muted)}.num{color:var(--accent);font-size:13px;font-weight:800}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.cta{padding:42px;border:1px solid #456a68;border-radius:22px;background:linear-gradient(120deg,#153a3b,#14263a)}.cta p{color:#d2e5e3;max-width:650px}.footer{padding:28px 0 48px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{padding:76px 0 64px}.grid,.steps{grid-template-columns:1fr}.nav a{margin-left:12px}.cta{padding:28px}.footer{display:block}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="Home">WEB STUDIO<span style="color:var(--accent)">.</span></a>
+    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <div class="eyebrow">Websites built around your business</div>
+      <h1>A better website.<br> A clearer next step.</h1>
+      <p>We design straightforward, responsive websites that help independent businesses explain what they do, earn trust and make it easier for customers to get in touch.</p>
+      <div class="actions"><a class="btn primary" href="#contact">Discuss a website</a><a class="btn secondary" href="#services">Explore services</a></div>
+    </section>
+    <section class="section" id="services"><div class="wrap">
+      <div class="eyebrow">What we can build</div><h2>Everything your first impression needs.</h2>
+      <div class="grid">
+        <article class="card"><div class="num">01 / BUSINESS WEBSITES</div><h3>Professional presence</h3><p>Clear pages for your services, location, opening details and the reasons customers should choose you.</p></article>
+        <article class="card"><div class="num">02 / LANDING PAGES</div><h3>Focused campaigns</h3><p>A purposeful page for one service, offer or audience, with a clear call to action.</p></article>
+        <article class="card"><div class="num">03 / IMPROVEMENTS</div><h3>Make it work better</h3><p>Mobile layout, content structure, accessibility basics, performance and search-friendly foundations.</p></article>
+      </div>
+    </div></section>
+    <section class="section" id="process"><div class="wrap">
+      <div class="eyebrow">A simple process</div><h2>From first conversation to launch.</h2>
+      <div class="steps">
+        <div><div class="num">STEP 01</div><h3>Understand</h3><p class="muted">We learn about your business, customers, goals and the pages you actually need.</p></div>
+        <div><div class="num">STEP 02</div><h3>Design & build</h3><p class="muted">We prepare a tailored design, make it responsive and review the details with you.</p></div>
+        <div><div class="num">STEP 03</div><h3>Review & launch</h3><p class="muted">After your approval, we agree the launch setup and hand over the finished website.</p></div>
+      </div>
+    </div></section>
+    <section class="section" id="contact"><div class="wrap"><div class="cta">
+      <div class="eyebrow">Start with a conversation</div><h2>Tell us what your business needs.</h2>
+      <p>Share your business name, location and the kind of website you have in mind. We can discuss a suitable scope before any work begins.</p>
+      <a class="btn primary" href="mailto:hello@example.com?subject=Website%20enquiry">Email the studio</a>
+      <p style="font-size:12px;margin:18px 0 0;color:#a9c5c2">Demo contact address — replace hello@example.com before publishing as a real business website.</p>
+    </div></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Web Studio. Demo website template.</span><span>Responsive • Accessible structure • No external dependencies</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
